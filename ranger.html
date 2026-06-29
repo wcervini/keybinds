@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ranger - Atajos de teclado</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page">
+  <div class="sticky-header">
+  <nav class="nav-bar">
+    <a href="zellij.html" class="nav-icon group" title="Atajos de Zellij">
+      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="nav-icon-svg group-hover:text-yellow"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+    </a>
+    <a href="kittykeys.html" class="nav-icon group" title="Atajos de Kitty">
+      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="nav-icon-svg group-hover:text-yellow"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+    </a>
+    <a href="Emoji.html" class="nav-icon group" title="Emojis para commits">
+      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="nav-icon-svg group-hover:text-yellow"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+    </a>
+  </nav>
+  <header class="header-center">
+    <h1 class="page-title">Ranger</h1>
+    <p class="page-subtitle">Atajos de teclado para el navegador de archivos Ranger</p>
+  </header>
+</div>
+
+  <div class="main-layout">
+    <nav class="sidebar">
+      <span class="sidebar-header">Saltar a</span>
+      <a href="#general" class="sidebar-link"><span class="sidebar-arrow">▸</span>General</a>
+      <a href="#movimiento" class="sidebar-link"><span class="sidebar-arrow">▸</span>Movimiento</a>
+      <a href="#operaciones" class="sidebar-link"><span class="sidebar-arrow">▸</span>Operaciones</a>
+      <a href="#comandos" class="sidebar-link"><span class="sidebar-arrow">▸</span>Comandos</a>
+      <a href="#pestanas" class="sidebar-link"><span class="sidebar-arrow">▸</span>Pestañas</a>
+      <a href="#sustitucion" class="sidebar-link"><span class="sidebar-arrow">▸</span>Sustitución</a>
+      <a href="#marcadores" class="sidebar-link"><span class="sidebar-arrow">▸</span>Marcadores</a>
+    </nav>
+    <div class="content-area">
+      <section class="section">
+        <h2 id="general" class="section-title">General</h2>
+    <div class="table-wrap">
+      <table class="table">
+        <thead>
+          <tr class="table-header">
+            <th class="table-header-cell">Atajo</th>
+            <th class="table-header-cell">Descripción</th>
+          </tr>
+        </thead>
+        <tbody class="table-body">
+          <tr class="table-row"><td class="cell-shortcut">ranger</td><td class="cell-desc">Iniciar Ranger</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">Q</td><td class="cell-desc">Salir de Ranger</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">R</td><td class="cell-desc">Recargar el directorio actual</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">?</td><td class="cell-desc">Manual / Atajos de Ranger</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="movimiento" class="section-title">Movimiento</h2>
+    <div class="table-wrap">
+      <table class="table">
+        <thead>
+          <tr class="table-header">
+            <th class="table-header-cell">Atajo</th>
+            <th class="table-header-cell">Descripción</th>
+          </tr>
+        </thead>
+        <tbody class="table-body">
+          <tr class="table-row"><td class="cell-shortcut">k</td><td class="cell-desc">Arriba</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">j</td><td class="cell-desc">Abajo</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">h</td><td class="cell-desc">Directorio padre</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">l</td><td class="cell-desc">Subdirectorio / abrir</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">gg</td><td class="cell-desc">Ir al inicio de la lista</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">G</td><td class="cell-desc">Ir al final de la lista</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">J</td><td class="cell-desc">Media página abajo</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">K</td><td class="cell-desc">Media página arriba</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">H</td><td class="cell-desc">Historial atrás</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">L</td><td class="cell-desc">Historial adelante</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">~</td><td class="cell-desc">Cambiar la vista</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="operaciones" class="section-title">Operaciones con archivos</h2>
+    <div class="table-wrap">
+      <table class="table">
+        <thead>
+          <tr class="table-header">
+            <th class="table-header-cell">Atajo</th>
+            <th class="table-header-cell">Descripción</th>
+          </tr>
+        </thead>
+        <tbody class="table-body">
+          <tr class="table-row"><td class="cell-shortcut">&lt;Enter&gt;</td><td class="cell-desc">Abrir archivo</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">r</td><td class="cell-desc">Abrir archivo con...</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">z</td><td class="cell-desc">Alternar opciones</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">o</td><td class="cell-desc">Cambiar orden de clasificación</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">zh</td><td class="cell-desc">Mostrar archivos ocultos</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">cw</td><td class="cell-desc">Renombrar archivo actual</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">yy</td><td class="cell-desc">Copiar (yank)</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">dd</td><td class="cell-desc">Cortar</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">pp</td><td class="cell-desc">Pegar</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">/</td><td class="cell-desc">Buscar archivos</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">n</td><td class="cell-desc">Siguiente resultado</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">N</td><td class="cell-desc">Resultado anterior</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">&lt;Delete&gt;</td><td class="cell-desc">Eliminar</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="comandos" class="section-title">Comandos</h2>
+    <div class="table-wrap">
+      <table class="table">
+        <thead>
+          <tr class="table-header">
+            <th class="table-header-cell">Atajo</th>
+            <th class="table-header-cell">Descripción</th>
+          </tr>
+        </thead>
+        <tbody class="table-body">
+          <tr class="table-row"><td class="cell-shortcut">:</td><td class="cell-desc">Ejecutar comando de Ranger</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">!</td><td class="cell-desc">Ejecutar comando de shell</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">chmod</td><td class="cell-desc">Cambiar permisos de archivo</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">du</td><td class="cell-desc">Uso de disco del directorio actual</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">S</td><td class="cell-desc">Abrir terminal en la ventana actual (salir para volver a Ranger)</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="pestanas" class="section-title">Pestañas</h2>
+    <div class="table-wrap">
+      <table class="table">
+        <thead>
+          <tr class="table-header">
+            <th class="table-header-cell">Atajo</th>
+            <th class="table-header-cell">Descripción</th>
+          </tr>
+        </thead>
+        <tbody class="table-body">
+          <tr class="table-row"><td class="cell-shortcut">Ctrl + n</td><td class="cell-desc">Crear nueva pestaña</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">Ctrl + w</td><td class="cell-desc">Cerrar pestaña actual</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">Tab</td><td class="cell-desc">Siguiente pestaña</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">Shift + Tab</td><td class="cell-desc">Pestaña anterior</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">Alt + [n]</td><td class="cell-desc">Ir a / crear pestaña [n]</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="sustitucion" class="section-title">Sustitución de archivos</h2>
+    <div class="table-wrap">
+      <table class="table">
+        <thead>
+          <tr class="table-header">
+            <th class="table-header-cell">Atajo</th>
+            <th class="table-header-cell">Descripción</th>
+          </tr>
+        </thead>
+        <tbody class="table-body">
+          <tr class="table-row"><td class="cell-shortcut">%f</td><td class="cell-desc">Sustituir por el archivo resaltado</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">%d</td><td class="cell-desc">Sustituir por el directorio actual</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">%s</td><td class="cell-desc">Sustituir por los archivos seleccionados</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">%t</td><td class="cell-desc">Sustituir por los archivos etiquetados</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="example-box">
+      <p class="text-sm"><span class="text-subtext0">Ejemplo:</span> <code class="text-peach">:bulkrename %s</code></p>
+    </div>
+
+    <h2 id="marcadores" class="section-title">Marcadores</h2>
+    <div class="table-wrap">
+      <table class="table">
+        <thead>
+          <tr class="table-header">
+            <th class="table-header-cell">Atajo</th>
+            <th class="table-header-cell">Descripción</th>
+          </tr>
+        </thead>
+        <tbody class="table-body">
+          <tr class="table-row"><td class="cell-shortcut">m + &lt;letra&gt;</td><td class="cell-desc">Crear marcador</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">um + &lt;letra&gt;</td><td class="cell-desc">Eliminar marcador</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">' + &lt;letra&gt;</td><td class="cell-desc">Ir al marcador</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">t</td><td class="cell-desc">Etiquetar archivo con *</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">t"&lt;marca&gt;</td><td class="cell-desc">Etiquetar archivo con marca personalizada</td></tr>
+        </tbody>
+      </table>
+    </div>
+      </section>
+    </div>
+  </div>
+</body>
+</html>

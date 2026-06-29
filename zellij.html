@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zellij - Atajos de teclado</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page">
+  <div class="sticky-header">
+  <nav class="nav-bar">
+    <a href="ranger.html" class="nav-icon group" title="Atajos de Ranger">
+      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="nav-icon-svg group-hover:text-yellow"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+    </a>
+    <a href="kittykeys.html" class="nav-icon group" title="Atajos de Kitty">
+      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="nav-icon-svg group-hover:text-yellow"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+    </a>
+    <a href="Emoji.html" class="nav-icon group" title="Emojis para commits">
+      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="nav-icon-svg group-hover:text-yellow"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+    </a>
+  </nav>
+  <header class="header-center">
+    <h1 class="page-title">Zellij</h1>
+    <p class="page-subtitle">Atajos de teclado para el multiplexor de terminal Zellij</p>
+  </header>
+</div>
+  <div class="main-layout">
+    <nav class="sidebar">
+      <span class="sidebar-header">Saltar a</span>
+      <a href="#globales" class="sidebar-link"><span class="sidebar-arrow">▸</span>Globales</a>
+      <a href="#normal" class="sidebar-link"><span class="sidebar-arrow">▸</span>Normal</a>
+      <a href="#pane" class="sidebar-link"><span class="sidebar-arrow">▸</span>Panel</a>
+      <a href="#tab" class="sidebar-link"><span class="sidebar-arrow">▸</span>Pestañas</a>
+      <a href="#resize" class="sidebar-link"><span class="sidebar-arrow">▸</span>Redimensionar</a>
+      <a href="#move" class="sidebar-link"><span class="sidebar-arrow">▸</span>Mover</a>
+      <a href="#scroll" class="sidebar-link"><span class="sidebar-arrow">▸</span>Scroll</a>
+      <a href="#search" class="sidebar-link"><span class="sidebar-arrow">▸</span>Búsqueda</a>
+      <a href="#session" class="sidebar-link"><span class="sidebar-arrow">▸</span>Sesión</a>
+      <a href="#tmux" class="sidebar-link"><span class="sidebar-arrow">▸</span>Tmux</a>
+      <a href="#locked" class="sidebar-link"><span class="sidebar-arrow">▸</span>Bloqueado</a>
+    </nav>
+    <div class="content-area">
+      <section class="section">
+        <h2 id="globales" class="section-title">Atajos globales (compartidos)</h2>
+    <div class="table-wrap">
+      <table class="table">
+        <thead>
+          <tr class="table-header">
+            <th class="table-header-cell">Atajo</th>
+            <th class="table-header-cell">Acción</th>
+          </tr>
+        </thead>
+        <tbody class="table-body">
+          <tr class="table-row"><td class="cell-shortcut">Ctrl + g</td><td class="cell-desc">Bloquear sesión (locked)</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">Ctrl + q</td><td class="cell-desc">Salir de Zellij</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">Alt + f</td><td class="cell-desc">Alternar paneles flotantes</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">Alt + n</td><td class="cell-desc">Nuevo panel</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">Alt + i</td><td class="cell-desc">Mover pestaña a la izquierda</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">Alt + o</td><td class="cell-desc">Mover pestaña a la derecha</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">Alt + h / Alt + Left</td><td class="cell-desc">Mover foco / pestaña a la izquierda</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">Alt + l / Alt + Right</td><td class="cell-desc">Mover foco / pestaña a la derecha</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">Alt + j / Alt + Down</td><td class="cell-desc">Mover foco abajo</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">Alt + k / Alt + Up</td><td class="cell-desc">Mover foco arriba</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">Alt + = / Alt + +</td><td class="cell-desc">Aumentar tamaño</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">Alt + -</td><td class="cell-desc">Disminuir tamaño</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">Alt + [</td><td class="cell-desc">Layout anterior</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">Alt + ]</td><td class="cell-desc">Siguiente layout</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">Alt + p</td><td class="cell-desc">Alternar panel en grupo</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">Alt + Shift + p</td><td class="cell-desc">Alternar marcado de grupo</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="normal" class="section-title">Modo Normal</h2>
+    <p class="mode-desc">Modo por defecto, desde aquí se accede a los demás modos.</p>
+    <div class="table-wrap">
+      <table class="table">
+        <thead>
+          <tr class="table-header">
+            <th class="table-header-cell">Atajo</th>
+            <th class="table-header-cell">Acción</th>
+          </tr>
+        </thead>
+        <tbody class="table-body">
+          <tr class="table-row"><td class="cell-shortcut">Ctrl + p</td><td class="cell-desc">Ir al modo panel</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">Ctrl + t</td><td class="cell-desc">Ir al modo pestañas</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">Ctrl + n</td><td class="cell-desc">Ir al modo redimensionar</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">Ctrl + s</td><td class="cell-desc">Ir al modo scroll</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">Ctrl + o</td><td class="cell-desc">Ir al modo sesión</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">Ctrl + h</td><td class="cell-desc">Ir al modo mover</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">Ctrl + b</td><td class="cell-desc">Ir al modo tmux</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="pane" class="section-title">Modo Panel (Pane)</h2>
+    <p class="mode-desc">Entrar con <code class="code-key">Ctrl + p</code>.</p>
+    <div class="table-wrap">
+      <table class="table">
+        <thead>
+          <tr class="table-header">
+            <th class="table-header-cell">Atajo</th>
+            <th class="table-header-cell">Acción</th>
+          </tr>
+        </thead>
+        <tbody class="table-body">
+          <tr class="table-row"><td class="cell-shortcut">Ctrl + p</td><td class="cell-desc">Volver al modo normal</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">h / Left</td><td class="cell-desc">Mover foco a la izquierda</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">l / Right</td><td class="cell-desc">Mover foco a la derecha</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">j / Down</td><td class="cell-desc">Mover foco abajo</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">k / Up</td><td class="cell-desc">Mover foco arriba</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">p</td><td class="cell-desc">Cambiar foco al panel anterior</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">n</td><td class="cell-desc">Nuevo panel (horizontal/vertical)</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">d</td><td class="cell-desc">Nuevo panel abajo</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">r</td><td class="cell-desc">Nuevo panel a la derecha</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">s</td><td class="cell-desc">Nuevo panel apilado</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">x</td><td class="cell-desc">Cerrar panel enfocado</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">f</td><td class="cell-desc">Alternar pantalla completa del panel</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">z</td><td class="cell-desc">Alternar marcos de panel</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">w</td><td class="cell-desc">Alternar paneles flotantes</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">e</td><td class="cell-desc">Alternar panel flotante/embebido</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">c</td><td class="cell-desc">Renombrar panel</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">i</td><td class="cell-desc">Fijar/desfijar panel</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="tab" class="section-title">Modo Pestañas (Tab)</h2>
+    <p class="mode-desc">Entrar con <code class="code-key">Ctrl + t</code>.</p>
+    <div class="table-wrap">
+      <table class="table">
+        <thead>
+          <tr class="table-header">
+            <th class="table-header-cell">Atajo</th>
+            <th class="table-header-cell">Acción</th>
+          </tr>
+        </thead>
+        <tbody class="table-body">
+          <tr class="table-row"><td class="cell-shortcut">Ctrl + t</td><td class="cell-desc">Volver al modo normal</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">r</td><td class="cell-desc">Renombrar pestaña</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">h / Left / Up / k</td><td class="cell-desc">Pestaña anterior</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">l / Right / Down / j</td><td class="cell-desc">Siguiente pestaña</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">n</td><td class="cell-desc">Nueva pestaña</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">x</td><td class="cell-desc">Cerrar pestaña</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">s</td><td class="cell-desc">Alternar pestaña sincronizada</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">b</td><td class="cell-desc">Dividir panel a nueva pestaña</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">]</td><td class="cell-desc">Dividir panel a nueva pestaña (derecha)</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">[</td><td class="cell-desc">Dividir panel a nueva pestaña (izquierda)</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">1 - 9</td><td class="cell-desc">Ir a pestaña [n]</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">Tab</td><td class="cell-desc">Alternar entre pestañas</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="resize" class="section-title">Modo Redimensionar (Resize)</h2>
+    <p class="mode-desc">Entrar con <code class="code-key">Ctrl + n</code>.</p>
+    <div class="table-wrap">
+      <table class="table">
+        <thead>
+          <tr class="table-header">
+            <th class="table-header-cell">Atajo</th>
+            <th class="table-header-cell">Acción</th>
+          </tr>
+        </thead>
+        <tbody class="table-body">
+          <tr class="table-row"><td class="cell-shortcut">Ctrl + n</td><td class="cell-desc">Volver al modo normal</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">h / Left</td><td class="cell-desc">Expandir a la izquierda</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">j / Down</td><td class="cell-desc">Expandir hacia abajo</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">k / Up</td><td class="cell-desc">Expandir hacia arriba</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">l / Right</td><td class="cell-desc">Expandir a la derecha</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">H</td><td class="cell-desc">Reducir a la izquierda</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">J</td><td class="cell-desc">Reducir hacia abajo</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">K</td><td class="cell-desc">Reducir hacia arriba</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">L</td><td class="cell-desc">Reducir a la derecha</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">= / +</td><td class="cell-desc">Aumentar tamaño</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">-</td><td class="cell-desc">Disminuir tamaño</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="move" class="section-title">Modo Mover (Move)</h2>
+    <p class="mode-desc">Entrar con <code class="code-key">Ctrl + h</code>.</p>
+    <div class="table-wrap">
+      <table class="table">
+        <thead>
+          <tr class="table-header">
+            <th class="table-header-cell">Atajo</th>
+            <th class="table-header-cell">Acción</th>
+          </tr>
+        </thead>
+        <tbody class="table-body">
+          <tr class="table-row"><td class="cell-shortcut">Ctrl + h</td><td class="cell-desc">Volver al modo normal</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">n / Tab</td><td class="cell-desc">Mover panel hacia adelante</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">p</td><td class="cell-desc">Mover panel hacia atrás</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">h / Left</td><td class="cell-desc">Mover panel a la izquierda</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">j / Down</td><td class="cell-desc">Mover panel abajo</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">k / Up</td><td class="cell-desc">Mover panel arriba</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">l / Right</td><td class="cell-desc">Mover panel a la derecha</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="scroll" class="section-title">Modo Scroll</h2>
+    <p class="mode-desc">Entrar con <code class="code-key">Ctrl + s</code>.</p>
+    <div class="table-wrap">
+      <table class="table">
+        <thead>
+          <tr class="table-header">
+            <th class="table-header-cell">Atajo</th>
+            <th class="table-header-cell">Acción</th>
+          </tr>
+        </thead>
+        <tbody class="table-body">
+          <tr class="table-row"><td class="cell-shortcut">Ctrl + s</td><td class="cell-desc">Volver al modo normal</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">e</td><td class="cell-desc">Editar scrollback</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">s</td><td class="cell-desc">Buscar (entrar a modo búsqueda)</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">Ctrl + c</td><td class="cell-desc">Ir al final del scroll</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">j / Down</td><td class="cell-desc">Desplazar hacia abajo</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">k / Up</td><td class="cell-desc">Desplazar hacia arriba</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">Ctrl + f / PageDown / Right / l</td><td class="cell-desc">Página abajo</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">Ctrl + b / PageUp / Left / h</td><td class="cell-desc">Página arriba</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">d</td><td class="cell-desc">Media página abajo</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">u</td><td class="cell-desc">Media página arriba</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="search" class="section-title">Modo Búsqueda (Search)</h2>
+    <p class="mode-desc">Entrar desde el modo scroll con <code class="code-key">s</code>.</p>
+    <div class="table-wrap">
+      <table class="table">
+        <thead>
+          <tr class="table-header">
+            <th class="table-header-cell">Atajo</th>
+            <th class="table-header-cell">Acción</th>
+          </tr>
+        </thead>
+        <tbody class="table-body">
+          <tr class="table-row"><td class="cell-shortcut">Ctrl + s</td><td class="cell-desc">Volver al modo normal</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">Ctrl + c</td><td class="cell-desc">Ir al final del scroll</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">j / Down</td><td class="cell-desc">Desplazar hacia abajo</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">k / Up</td><td class="cell-desc">Desplazar hacia arriba</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">n</td><td class="cell-desc">Siguiente resultado</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">p</td><td class="cell-desc">Resultado anterior</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">c</td><td class="cell-desc">Alternar sensibilidad de mayúsculas</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">w</td><td class="cell-desc">Alternar búsqueda envolvente</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">o</td><td class="cell-desc">Alternar palabra completa</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="session" class="section-title">Modo Sesión (Session)</h2>
+    <p class="mode-desc">Entrar con <code class="code-key">Ctrl + o</code>.</p>
+    <div class="table-wrap">
+      <table class="table">
+        <thead>
+          <tr class="table-header">
+            <th class="table-header-cell">Atajo</th>
+            <th class="table-header-cell">Acción</th>
+          </tr>
+        </thead>
+        <tbody class="table-body">
+          <tr class="table-row"><td class="cell-shortcut">Ctrl + o</td><td class="cell-desc">Volver al modo normal</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">Ctrl + s</td><td class="cell-desc">Ir al modo scroll</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">d</td><td class="cell-desc">Desconectar (detach)</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">w</td><td class="cell-desc">Abrir gestor de sesiones</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">c</td><td class="cell-desc">Abrir configuración</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">p</td><td class="cell-desc">Abrir gestor de plugins</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">a</td><td class="cell-desc">Acerca de Zellij</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">s</td><td class="cell-desc">Compartir sesión</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">l</td><td class="cell-desc">Gestor de layouts</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="tmux" class="section-title">Modo Tmux</h2>
+    <p class="mode-desc">Entrar con <code class="code-key">Ctrl + b</code> — atajos estilo tmux.</p>
+    <div class="table-wrap">
+      <table class="table">
+        <thead>
+          <tr class="table-header">
+            <th class="table-header-cell">Atajo</th>
+            <th class="table-header-cell">Acción</th>
+          </tr>
+        </thead>
+        <tbody class="table-body">
+          <tr class="table-row"><td class="cell-shortcut">[</td><td class="cell-desc">Ir al modo scroll</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">Ctrl + b</td><td class="cell-desc">Enviar Ctrl+b a la terminal</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">"</td><td class="cell-desc">Nuevo panel abajo</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">%</td><td class="cell-desc">Nuevo panel a la derecha</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">z</td><td class="cell-desc">Alternar pantalla completa</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">c</td><td class="cell-desc">Nueva pestaña</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">,</td><td class="cell-desc">Renombrar pestaña</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">p</td><td class="cell-desc">Pestaña anterior</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">n</td><td class="cell-desc">Siguiente pestaña</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">h / Left</td><td class="cell-desc">Mover foco a la izquierda</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">l / Right</td><td class="cell-desc">Mover foco a la derecha</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">j / Down</td><td class="cell-desc">Mover foco abajo</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">k / Up</td><td class="cell-desc">Mover foco arriba</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">o</td><td class="cell-desc">Siguiente panel</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">d</td><td class="cell-desc">Desconectar (detach)</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">Space</td><td class="cell-desc">Siguiente layout</td></tr>
+          <tr class="table-row"><td class="cell-shortcut">x</td><td class="cell-desc">Cerrar panel enfocado</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="locked" class="section-title">Modo Bloqueado (Locked)</h2>
+    <p class="mode-desc">Entrar con <code class="code-key">Ctrl + g</code> desde cualquier modo.</p>
+    <div class="table-wrap">
+      <table class="table">
+        <thead>
+          <tr class="table-header">
+            <th class="table-header-cell">Atajo</th>
+            <th class="table-header-cell">Acción</th>
+          </tr>
+        </thead>
+        <tbody class="table-body">
+          <tr class="table-row"><td class="cell-shortcut">Ctrl + g</td><td class="cell-desc">Volver al modo normal</td></tr>
+        </tbody>
+      </table>
+    </div>
+    </section>
+
+    <footer class="footer-text">
+      Basado en la <a href="https://zellij.dev/documentation/" class="text-yellow hover:underline">documentación oficial de Zellij</a>
+    </footer>
+  </div>
+</div>
+</body>
+</html>

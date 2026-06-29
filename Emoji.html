@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Emojis - Conventional Commits</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page">
+  <div class="sticky-header">
+  <nav class="nav-bar">
+    <a href="zellij.html" class="nav-icon group" title="Atajos de Zellij">
+      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="nav-icon-svg group-hover:text-yellow"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+    </a>
+    <a href="ranger.html" class="nav-icon group" title="Atajos de Ranger">
+      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="nav-icon-svg group-hover:text-yellow"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+    </a>
+    <a href="kittykeys.html" class="nav-icon group" title="Atajos de Kitty">
+      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="nav-icon-svg group-hover:text-yellow"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+    </a>
+  </nav>
+  <header class="header-center">
+    <h1 class="page-title">Emojis</h1>
+    <p class="page-subtitle">Referencia rápida de emojis para commits con su scope de Conventional Commits</p>
+  </header>
+</div>
+  <div class="emoji-table-wrap">
+    <div class="filter-bar">
+      <button onclick="filterScope('all')" class="filter-btn" data-scope="all">All</button>
+      <button onclick="filterScope('feat')" class="filter-btn" data-scope="feat">✨ feat</button>
+      <button onclick="filterScope('fix')" class="filter-btn" data-scope="fix">🐛 fix</button>
+      <button onclick="filterScope('refactor')" class="filter-btn" data-scope="refactor">♻️ refactor</button>
+      <button onclick="filterScope('docs')" class="filter-btn" data-scope="docs">📝 docs</button>
+      <button onclick="filterScope('build')" class="filter-btn" data-scope="build">📦 build</button>
+      <button onclick="filterScope('ci')" class="filter-btn" data-scope="ci">👷 ci</button>
+      <button onclick="filterScope('test')" class="filter-btn" data-scope="test">🧪 test</button>
+      <button onclick="filterScope('style')" class="filter-btn" data-scope="style">💄 style</button>
+      <button onclick="filterScope('chore')" class="filter-btn" data-scope="chore">🔧 chore</button>
+      <button onclick="filterScope('perf')" class="filter-btn" data-scope="perf">⚡ perf</button>
+      <button onclick="filterScope('revert')" class="filter-btn" data-scope="revert">⏪ revert</button>
+    </div>
+
+    <table class="w-full text-sm border-collapse">
+      <thead>
+        <tr class="table-header">
+          <th class="text-left p-3 pl-5 font-semibold w-16">Emoji</th>
+          <th class="text-left p-3 font-semibold">Name</th>
+          <th class="text-left p-3 font-semibold w-24">Scope</th>
+          <th class="text-left p-3 pr-5 font-semibold">Description</th>
+        </tr>
+      </thead>
+      <tbody class="table-body">
+        <tr class="scope-row table-row cursor-pointer" data-scope="feat">
+          <td class="p-3 pl-5 text-2xl leading-none">🥚</td>
+          <td class="p-3 text-text">egg</td>
+          <td class="p-3"><span class="badge-feat">feat</span></td>
+          <td class="p-3 pr-5 text-subtext0">Add or update an easter egg.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="feat">
+          <td class="p-3 pl-5 text-2xl leading-none">📈</td>
+          <td class="p-3 text-text">chart-with-upwards-trend</td>
+          <td class="p-3"><span class="badge-feat">feat</span></td>
+          <td class="p-3 pr-5 text-subtext0">Add or update analytics or track code.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="feat">
+          <td class="p-3 pl-5 text-2xl leading-none">💫</td>
+          <td class="p-3 text-text">dizzy</td>
+          <td class="p-3"><span class="badge-feat">feat</span></td>
+          <td class="p-3 pr-5 text-subtext0">Add or update animations and transitions.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="feat">
+          <td class="p-3 pl-5 text-2xl leading-none">👔</td>
+          <td class="p-3 text-text">necktie</td>
+          <td class="p-3"><span class="badge-feat">feat</span></td>
+          <td class="p-3 pr-5 text-subtext0">Add or update business logic.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="feat">
+          <td class="p-3 pl-5 text-2xl leading-none">🧵</td>
+          <td class="p-3 text-text">thread</td>
+          <td class="p-3"><span class="badge-feat">feat</span></td>
+          <td class="p-3 pr-5 text-subtext0">Add or update code related to multithreading or concurrency.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="feat">
+          <td class="p-3 pl-5 text-2xl leading-none">🦺</td>
+          <td class="p-3 text-text">safety-vest</td>
+          <td class="p-3"><span class="badge-feat">feat</span></td>
+          <td class="p-3 pr-5 text-subtext0">Add or update code related to validation.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="feat">
+          <td class="p-3 pl-5 text-2xl leading-none">🩺</td>
+          <td class="p-3 text-text">stethoscope</td>
+          <td class="p-3"><span class="badge-feat">feat</span></td>
+          <td class="p-3 pr-5 text-subtext0">Add or update healthcheck.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="feat">
+          <td class="p-3 pl-5 text-2xl leading-none">🔊</td>
+          <td class="p-3 text-text">loud-sound</td>
+          <td class="p-3"><span class="badge-feat">feat</span></td>
+          <td class="p-3 pr-5 text-subtext0">Add or update logs.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="feat">
+          <td class="p-3 pl-5 text-2xl leading-none">🌱</td>
+          <td class="p-3 text-text">seedling</td>
+          <td class="p-3"><span class="badge-feat">feat</span></td>
+          <td class="p-3 pr-5 text-subtext0">Add or update seed files.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="feat">
+          <td class="p-3 pl-5 text-2xl leading-none">💬</td>
+          <td class="p-3 text-text">speech-balloon</td>
+          <td class="p-3"><span class="badge-feat">feat</span></td>
+          <td class="p-3 pr-5 text-subtext0">Add or update text and literals.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="feat">
+          <td class="p-3 pl-5 text-2xl leading-none">🏷️</td>
+          <td class="p-3 text-text">label</td>
+          <td class="p-3"><span class="badge-feat">feat</span></td>
+          <td class="p-3 pr-5 text-subtext0">Add or update types.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="feat">
+          <td class="p-3 pl-5 text-2xl leading-none">🚩</td>
+          <td class="p-3 text-text">triangular-flag-on-post</td>
+          <td class="p-3"><span class="badge-feat">feat</span></td>
+          <td class="p-3 pr-5 text-subtext0">Add, update, or remove feature flags.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="feat">
+          <td class="p-3 pl-5 text-2xl leading-none">🦖</td>
+          <td class="p-3 text-text">t-rex</td>
+          <td class="p-3"><span class="badge-feat">feat</span></td>
+          <td class="p-3 pr-5 text-subtext0">Code that adds backwards compatibility.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="feat">
+          <td class="p-3 pl-5 text-2xl leading-none">🧐</td>
+          <td class="p-3 text-text">monocle-face</td>
+          <td class="p-3"><span class="badge-feat">feat</span></td>
+          <td class="p-3 pr-5 text-subtext0">Data exploration/inspection.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="feat">
+          <td class="p-3 pl-5 text-2xl leading-none">♿️</td>
+          <td class="p-3 text-text">wheelchair</td>
+          <td class="p-3"><span class="badge-feat">feat</span></td>
+          <td class="p-3 pr-5 text-subtext0">Improve accessibility.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="feat">
+          <td class="p-3 pl-5 text-2xl leading-none">✈️</td>
+          <td class="p-3 text-text">airplane</td>
+          <td class="p-3"><span class="badge-feat">feat</span></td>
+          <td class="p-3 pr-5 text-subtext0">Improve offline support.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="feat">
+          <td class="p-3 pl-5 text-2xl leading-none">🔍️</td>
+          <td class="p-3 text-text">mag</td>
+          <td class="p-3"><span class="badge-feat">feat</span></td>
+          <td class="p-3 pr-5 text-subtext0">Improve SEO.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="feat">
+          <td class="p-3 pl-5 text-2xl leading-none">🚸</td>
+          <td class="p-3 text-text">children-crossing</td>
+          <td class="p-3"><span class="badge-feat">feat</span></td>
+          <td class="p-3 pr-5 text-subtext0">Improve user experience / usability.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="feat">
+          <td class="p-3 pl-5 text-2xl leading-none">🌐</td>
+          <td class="p-3 text-text">globe-with-meridians</td>
+          <td class="p-3"><span class="badge-feat">feat</span></td>
+          <td class="p-3 pr-5 text-subtext0">Internationalization and localization.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="feat">
+          <td class="p-3 pl-5 text-2xl leading-none">💥</td>
+          <td class="p-3 text-text">boom</td>
+          <td class="p-3"><span class="badge-feat">feat</span></td>
+          <td class="p-3 pr-5 text-subtext0">Introduce breaking changes.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="feat">
+          <td class="p-3 pl-5 text-2xl leading-none">✨</td>
+          <td class="p-3 text-text">sparkles</td>
+          <td class="p-3"><span class="badge-feat">feat</span></td>
+          <td class="p-3 pr-5 text-subtext0">Introduce new features.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="feat">
+          <td class="p-3 pl-5 text-2xl leading-none">🗃️</td>
+          <td class="p-3 text-text">card-file-box</td>
+          <td class="p-3"><span class="badge-feat">feat</span></td>
+          <td class="p-3 pr-5 text-subtext0">Perform database related changes.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="feat">
+          <td class="p-3 pl-5 text-2xl leading-none">⚗️</td>
+          <td class="p-3 text-text">alembic</td>
+          <td class="p-3"><span class="badge-feat">feat</span></td>
+          <td class="p-3 pr-5 text-subtext0">Perform experiments.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="feat">
+          <td class="p-3 pl-5 text-2xl leading-none">🔇</td>
+          <td class="p-3 text-text">mute</td>
+          <td class="p-3"><span class="badge-feat">feat</span></td>
+          <td class="p-3 pr-5 text-subtext0">Remove logs.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="feat">
+          <td class="p-3 pl-5 text-2xl leading-none">🛂</td>
+          <td class="p-3 text-text">passport-control</td>
+          <td class="p-3"><span class="badge-feat">feat</span></td>
+          <td class="p-3 pr-5 text-subtext0">Work on code related to authorization, roles and permissions.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="feat">
+          <td class="p-3 pl-5 text-2xl leading-none">📱</td>
+          <td class="p-3 text-text">iphone</td>
+          <td class="p-3"><span class="badge-feat">feat</span></td>
+          <td class="p-3 pr-5 text-subtext0">Work on responsive design.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="fix">
+          <td class="p-3 pl-5 text-2xl leading-none">🥅</td>
+          <td class="p-3 text-text">goal-net</td>
+          <td class="p-3"><span class="badge-fix">fix</span></td>
+          <td class="p-3 pr-5 text-subtext0">Catch errors.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="fix">
+          <td class="p-3 pl-5 text-2xl leading-none">🚑️</td>
+          <td class="p-3 text-text">ambulance</td>
+          <td class="p-3"><span class="badge-fix">fix</span></td>
+          <td class="p-3 pr-5 text-subtext0">Critical hotfix.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="fix">
+          <td class="p-3 pl-5 text-2xl leading-none">🐛</td>
+          <td class="p-3 text-text">bug</td>
+          <td class="p-3"><span class="badge-fix">fix</span></td>
+          <td class="p-3 pr-5 text-subtext0">Fix a bug.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="fix">
+          <td class="p-3 pl-5 text-2xl leading-none">🚨</td>
+          <td class="p-3 text-text">rotating-light</td>
+          <td class="p-3"><span class="badge-fix">fix</span></td>
+          <td class="p-3 pr-5 text-subtext0">Fix compiler / linter warnings.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="fix">
+          <td class="p-3 pl-5 text-2xl leading-none">🔒️</td>
+          <td class="p-3 text-text">lock</td>
+          <td class="p-3"><span class="badge-fix">fix</span></td>
+          <td class="p-3 pr-5 text-subtext0">Fix security or privacy issues.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="fix">
+          <td class="p-3 pl-5 text-2xl leading-none">🩹</td>
+          <td class="p-3 text-text">adhesive-bandage</td>
+          <td class="p-3"><span class="badge-fix">fix</span></td>
+          <td class="p-3 pr-5 text-subtext0">Simple fix for a non-critical issue.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="fix">
+          <td class="p-3 pl-5 text-2xl leading-none">👽️</td>
+          <td class="p-3 text-text">alien</td>
+          <td class="p-3"><span class="badge-fix">fix</span></td>
+          <td class="p-3 pr-5 text-subtext0">Update code due to external API changes.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="refactor">
+          <td class="p-3 pl-5 text-2xl leading-none">🗑️</td>
+          <td class="p-3 text-text">wastebasket</td>
+          <td class="p-3"><span class="badge-refactor">refactor</span></td>
+          <td class="p-3 pr-5 text-subtext0">Deprecate code that needs to be cleaned up.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="refactor">
+          <td class="p-3 pl-5 text-2xl leading-none">🎨</td>
+          <td class="p-3 text-text">art</td>
+          <td class="p-3"><span class="badge-refactor">refactor</span></td>
+          <td class="p-3 pr-5 text-subtext0">Improve structure / format of the code.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="refactor">
+          <td class="p-3 pl-5 text-2xl leading-none">🏗️</td>
+          <td class="p-3 text-text">building-construction</td>
+          <td class="p-3"><span class="badge-refactor">refactor</span></td>
+          <td class="p-3 pr-5 text-subtext0">Make architectural changes.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="refactor">
+          <td class="p-3 pl-5 text-2xl leading-none">🚚</td>
+          <td class="p-3 text-text">truck</td>
+          <td class="p-3"><span class="badge-refactor">refactor</span></td>
+          <td class="p-3 pr-5 text-subtext0">Move or rename resources (e.g.: files, paths, routes).</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="refactor">
+          <td class="p-3 pl-5 text-2xl leading-none">♻️</td>
+          <td class="p-3 text-text">recycle</td>
+          <td class="p-3"><span class="badge-refactor">refactor</span></td>
+          <td class="p-3 pr-5 text-subtext0">Refactor code.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="refactor">
+          <td class="p-3 pl-5 text-2xl leading-none">🔥</td>
+          <td class="p-3 text-text">fire</td>
+          <td class="p-3"><span class="badge-refactor">refactor</span></td>
+          <td class="p-3 pr-5 text-subtext0">Remove code or files.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="refactor">
+          <td class="p-3 pl-5 text-2xl leading-none">⚰️</td>
+          <td class="p-3 text-text">coffin</td>
+          <td class="p-3"><span class="badge-refactor">refactor</span></td>
+          <td class="p-3 pr-5 text-subtext0">Remove dead code.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="docs">
+          <td class="p-3 pl-5 text-2xl leading-none">💡</td>
+          <td class="p-3 text-text">bulb</td>
+          <td class="p-3"><span class="badge-docs">docs</span></td>
+          <td class="p-3 pr-5 text-subtext0">Add or update comments in source code.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="docs">
+          <td class="p-3 pl-5 text-2xl leading-none">👥</td>
+          <td class="p-3 text-text">busts-in-silhouette</td>
+          <td class="p-3"><span class="badge-docs">docs</span></td>
+          <td class="p-3 pr-5 text-subtext0">Add or update contributor(s).</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="docs">
+          <td class="p-3 pl-5 text-2xl leading-none">📝</td>
+          <td class="p-3 text-text">memo</td>
+          <td class="p-3"><span class="badge-docs">docs</span></td>
+          <td class="p-3 pr-5 text-subtext0">Add or update documentation.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="docs">
+          <td class="p-3 pl-5 text-2xl leading-none">📄</td>
+          <td class="p-3 text-text">page-facing-up</td>
+          <td class="p-3"><span class="badge-docs">docs</span></td>
+          <td class="p-3 pr-5 text-subtext0">Add or update license.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="docs">
+          <td class="p-3 pl-5 text-2xl leading-none">✏️</td>
+          <td class="p-3 text-text">pencil2</td>
+          <td class="p-3"><span class="badge-docs">docs</span></td>
+          <td class="p-3 pr-5 text-subtext0">Fix typos.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="build">
+          <td class="p-3 pl-5 text-2xl leading-none">➕</td>
+          <td class="p-3 text-text">heavy-plus-sign</td>
+          <td class="p-3"><span class="badge-build">build</span></td>
+          <td class="p-3 pr-5 text-subtext0">Add a dependency.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="build">
+          <td class="p-3 pl-5 text-2xl leading-none">📦️</td>
+          <td class="p-3 text-text">package</td>
+          <td class="p-3"><span class="badge-build">build</span></td>
+          <td class="p-3 pr-5 text-subtext0">Add or update compiled files or packages.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="build">
+          <td class="p-3 pl-5 text-2xl leading-none">🔨</td>
+          <td class="p-3 text-text">hammer</td>
+          <td class="p-3"><span class="badge-build">build</span></td>
+          <td class="p-3 pr-5 text-subtext0">Add or update development scripts.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="build">
+          <td class="p-3 pl-5 text-2xl leading-none">⬇️</td>
+          <td class="p-3 text-text">arrow-down</td>
+          <td class="p-3"><span class="badge-build">build</span></td>
+          <td class="p-3 pr-5 text-subtext0">Downgrade dependencies.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="build">
+          <td class="p-3 pl-5 text-2xl leading-none">🧱</td>
+          <td class="p-3 text-text">bricks</td>
+          <td class="p-3"><span class="badge-build">build</span></td>
+          <td class="p-3 pr-5 text-subtext0">Infrastructure related changes.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="build">
+          <td class="p-3 pl-5 text-2xl leading-none">📌</td>
+          <td class="p-3 text-text">pushpin</td>
+          <td class="p-3"><span class="badge-build">build</span></td>
+          <td class="p-3 pr-5 text-subtext0">Pin dependencies to specific versions.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="build">
+          <td class="p-3 pl-5 text-2xl leading-none">➖</td>
+          <td class="p-3 text-text">heavy-minus-sign</td>
+          <td class="p-3"><span class="badge-build">build</span></td>
+          <td class="p-3 pr-5 text-subtext0">Remove a dependency.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="build">
+          <td class="p-3 pl-5 text-2xl leading-none">⬆️</td>
+          <td class="p-3 text-text">arrow-up</td>
+          <td class="p-3"><span class="badge-build">build</span></td>
+          <td class="p-3 pr-5 text-subtext0">Upgrade dependencies.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="ci">
+          <td class="p-3 pl-5 text-2xl leading-none">👷</td>
+          <td class="p-3 text-text">construction-worker</td>
+          <td class="p-3"><span class="badge-ci">ci</span></td>
+          <td class="p-3 pr-5 text-subtext0">Add or update CI build system.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="ci">
+          <td class="p-3 pl-5 text-2xl leading-none">🚀</td>
+          <td class="p-3 text-text">rocket</td>
+          <td class="p-3"><span class="badge-ci">ci</span></td>
+          <td class="p-3 pr-5 text-subtext0">Deploy stuff.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="ci">
+          <td class="p-3 pl-5 text-2xl leading-none">💚</td>
+          <td class="p-3 text-text">green-heart</td>
+          <td class="p-3"><span class="badge-ci">ci</span></td>
+          <td class="p-3 pr-5 text-subtext0">Fix CI Build.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="ci">
+          <td class="p-3 pl-5 text-2xl leading-none">🔀</td>
+          <td class="p-3 text-text">twisted-rightwards-arrows</td>
+          <td class="p-3"><span class="badge-ci">ci</span></td>
+          <td class="p-3 pr-5 text-subtext0">Merge branches.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="ci">
+          <td class="p-3 pl-5 text-2xl leading-none">🔖</td>
+          <td class="p-3 text-text">bookmark</td>
+          <td class="p-3"><span class="badge-ci">ci</span></td>
+          <td class="p-3 pr-5 text-subtext0">Release / Version tags.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="test">
+          <td class="p-3 pl-5 text-2xl leading-none">🧪</td>
+          <td class="p-3 text-text">test-tube</td>
+          <td class="p-3"><span class="badge-test">test</span></td>
+          <td class="p-3 pr-5 text-subtext0">Add a failing test.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="test">
+          <td class="p-3 pl-5 text-2xl leading-none">📸</td>
+          <td class="p-3 text-text">camera-flash</td>
+          <td class="p-3"><span class="badge-test">test</span></td>
+          <td class="p-3 pr-5 text-subtext0">Add or update snapshots.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="test">
+          <td class="p-3 pl-5 text-2xl leading-none">✅</td>
+          <td class="p-3 text-text">white-check-mark</td>
+          <td class="p-3"><span class="badge-test">test</span></td>
+          <td class="p-3 pr-5 text-subtext0">Add, update, or pass tests.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="test">
+          <td class="p-3 pl-5 text-2xl leading-none">🤡</td>
+          <td class="p-3 text-text">clown-face</td>
+          <td class="p-3"><span class="badge-test">test</span></td>
+          <td class="p-3 pr-5 text-subtext0">Mock things.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="style">
+          <td class="p-3 pl-5 text-2xl leading-none">💄</td>
+          <td class="p-3 text-text">lipstick</td>
+          <td class="p-3"><span class="badge-style">style</span></td>
+          <td class="p-3 pr-5 text-subtext0">Add or update the UI and style files.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="chore">
+          <td class="p-3 pl-5 text-2xl leading-none">🙈</td>
+          <td class="p-3 text-text">see-no-evil</td>
+          <td class="p-3"><span class="badge-chore">chore</span></td>
+          <td class="p-3 pr-5 text-subtext0">Add or update a .gitignore file.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="chore">
+          <td class="p-3 pl-5 text-2xl leading-none">🍱</td>
+          <td class="p-3 text-text">bento</td>
+          <td class="p-3"><span class="badge-chore">chore</span></td>
+          <td class="p-3 pr-5 text-subtext0">Add or update assets.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="chore">
+          <td class="p-3 pl-5 text-2xl leading-none">🔧</td>
+          <td class="p-3 text-text">wrench</td>
+          <td class="p-3"><span class="badge-chore">chore</span></td>
+          <td class="p-3 pr-5 text-subtext0">Add or update configuration files.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="chore">
+          <td class="p-3 pl-5 text-2xl leading-none">🔐</td>
+          <td class="p-3 text-text">closed-lock-with-key</td>
+          <td class="p-3"><span class="badge-chore">chore</span></td>
+          <td class="p-3 pr-5 text-subtext0">Add or update secrets.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="chore">
+          <td class="p-3 pl-5 text-2xl leading-none">💸</td>
+          <td class="p-3 text-text">money-with-wings</td>
+          <td class="p-3"><span class="badge-chore">chore</span></td>
+          <td class="p-3 pr-5 text-subtext0">Add sponsorships or money related infrastructure.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="chore">
+          <td class="p-3 pl-5 text-2xl leading-none">🎉</td>
+          <td class="p-3 text-text">tada</td>
+          <td class="p-3"><span class="badge-chore">chore</span></td>
+          <td class="p-3 pr-5 text-subtext0">Begin a project.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="chore">
+          <td class="p-3 pl-5 text-2xl leading-none">🧑‍💻</td>
+          <td class="p-3 text-text">technologist</td>
+          <td class="p-3"><span class="badge-chore">chore</span></td>
+          <td class="p-3 pr-5 text-subtext0">Improve developer experience.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="chore">
+          <td class="p-3 pl-5 text-2xl leading-none">🚧</td>
+          <td class="p-3 text-text">construction</td>
+          <td class="p-3"><span class="badge-chore">chore</span></td>
+          <td class="p-3 pr-5 text-subtext0">Work in progress.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="chore">
+          <td class="p-3 pl-5 text-2xl leading-none">💩</td>
+          <td class="p-3 text-text">poop</td>
+          <td class="p-3"><span class="badge-chore">chore</span></td>
+          <td class="p-3 pr-5 text-subtext0">Write bad code that needs to be improved.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="chore">
+          <td class="p-3 pl-5 text-2xl leading-none">🍻</td>
+          <td class="p-3 text-text">beers</td>
+          <td class="p-3"><span class="badge-chore">chore</span></td>
+          <td class="p-3 pr-5 text-subtext0">Write code drunkenly.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="perf">
+          <td class="p-3 pl-5 text-2xl leading-none">⚡️</td>
+          <td class="p-3 text-text">zap</td>
+          <td class="p-3"><span class="badge-perf">perf</span></td>
+          <td class="p-3 pr-5 text-subtext0">Improve performance.</td>
+        </tr>
+        <tr class="scope-row table-row cursor-pointer" data-scope="revert">
+          <td class="p-3 pl-5 text-2xl leading-none">⏪️</td>
+          <td class="p-3 text-text">rewind</td>
+          <td class="p-3"><span class="badge-revert">revert</span></td>
+          <td class="p-3 pr-5 text-subtext0">Revert changes.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p class="text-overlay0 text-xs text-center mt-6">
+    Basado en <a href="https://gitmoji.dev" class="text-yellow hover:underline">gitmoji</a> ·
+    Scopes de <a href="https://www.conventionalcommits.org" class="text-yellow hover:underline">Conventional Commits</a>
+  </p>
+
+  <div id="toast" class="toast"></div>
+
+  <script>
+    function filterScope(scope) {
+      document.querySelectorAll('.scope-row').forEach(row => {
+        row.style.display = (scope === 'all' || row.dataset.scope === scope) ? '' : 'none'
+      })
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        const isActive = btn.dataset.scope === scope
+        btn.style.background = isActive ? '#45475a' : 'transparent'
+        btn.style.borderColor = isActive ? '#f9e2af' : '#585b70'
+        btn.style.color = isActive ? '#cdd6f4' : '#a6adc8'
+      })
+    }
+
+    document.querySelector('tbody').addEventListener('click', e => {
+      const row = e.target.closest('.scope-row')
+      if (!row) return
+      const emoji = row.cells[0].textContent.trim()
+      const name = row.cells[1].textContent.trim()
+      const text = `:${name}:`
+      navigator.clipboard.writeText(text).then(() => {
+        const toast = document.getElementById('toast')
+        toast.textContent = `${emoji} Copied ${text}`
+        toast.style.opacity = '1'
+        setTimeout(() => { toast.style.opacity = '0' }, 1500)
+      })
+    })
+
+    filterScope('all')
+  </script>
+</body>
+</html>
